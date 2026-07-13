@@ -1,0 +1,32 @@
+<svg viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Photographie du cabinet à venir</title>
+  <desc id="desc">Emplacement réservé pour une photographie du cabinet Côté Martineau, avocats.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#112845" />
+      <stop offset="100%" stop-color="#0B1F3A" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <rect x="40" y="40" width="720" height="920" fill="none" stroke="#C8A96A" stroke-width="1" opacity="0.55" />
+
+  <path d="M56 56 L56 110" stroke="#C8A96A" stroke-width="2" />
+  <path d="M56 56 L110 56" stroke="#C8A96A" stroke-width="2" />
+  <path d="M744 56 L744 110" stroke="#C8A96A" stroke-width="2" />
+  <path d="M744 56 L690 56" stroke="#C8A96A" stroke-width="2" />
+  <path d="M56 944 L56 890" stroke="#C8A96A" stroke-width="2" />
+  <path d="M56 944 L110 944" stroke="#C8A96A" stroke-width="2" />
+  <path d="M744 944 L744 890" stroke="#C8A96A" stroke-width="2" />
+  <path d="M744 944 L690 944" stroke="#C8A96A" stroke-width="2" />
+
+  <g transform="translate(400 470)" stroke="#C8A96A" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M0 -60 V60" />
+    <path d="M-46 60 H46" />
+    <path d="M0 -60 L-42 -34 L0 -8 L42 -34 Z" opacity="0" />
+    <path d="M0 -44 L-38 -24 L-8 4 A26 26 0 0 1 -38 -24" />
+    <path d="M0 -44 L38 -24 L8 4 A26 26 0 0 0 38 -24" />
+  </g>
+
+  <text x="400" y="590" text-anchor="middle" fill="#C9CDD4" font-family="Georgia, serif" font-size="20" letter-spacing="1">Photographie du cabinet</text>
+  <text x="400" y="618" text-anchor="middle" fill="#8b93a3" font-family="Georgia, serif" font-style="italic" font-size="14" letter-spacing="0.5">Emplacement réservé — à remplacer</text>
+</svg>
