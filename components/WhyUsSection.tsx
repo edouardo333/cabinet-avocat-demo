@@ -1,13 +1,20 @@
 import Reveal from "./Reveal";
-import { IconEar, IconChat, IconScale, IconLock, IconCompass, IconMapPin } from "./icons";
+import {
+  IconEarPremium,
+  IconChatPremium,
+  IconJusticeScale,
+  IconLockPremium,
+  IconCompassPremium,
+  IconMapPinPremium,
+} from "./icons";
 
 const REASONS = [
-  { icon: IconEar, title: "Écoute", text: "Une attention réelle portée à votre situation et à vos préoccupations." },
-  { icon: IconChat, title: "Communication", text: "Des explications claires, sans jargon inutile, à chaque étape." },
-  { icon: IconScale, title: "Rigueur", text: "Un traitement sérieux et méthodique de chaque dossier." },
-  { icon: IconLock, title: "Confidentialité", text: "Un cadre discret pour aborder des enjeux souvent délicats." },
-  { icon: IconCompass, title: "Approche personnalisée", text: "Des conseils ajustés à votre réalité, non à un modèle standard." },
-  { icon: IconMapPin, title: "Présence locale", text: "Un cabinet établi à Thetford Mines, proche de sa communauté." },
+  { icon: IconEarPremium, title: "Écoute", text: "Une attention réelle portée à votre situation et à vos préoccupations." },
+  { icon: IconChatPremium, title: "Communication", text: "Des explications claires, sans jargon inutile, à chaque étape." },
+  { icon: IconJusticeScale, title: "Rigueur", text: "Un traitement sérieux et méthodique de chaque dossier." },
+  { icon: IconLockPremium, title: "Confidentialité", text: "Un cadre discret pour aborder des enjeux souvent délicats." },
+  { icon: IconCompassPremium, title: "Approche personnalisée", text: "Des conseils ajustés à votre réalité, non à un modèle standard." },
+  { icon: IconMapPinPremium, title: "Présence locale", text: "Un cabinet établi à Thetford Mines, proche de sa communauté." },
 ];
 
 export default function WhyUsSection() {

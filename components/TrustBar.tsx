@@ -1,24 +1,24 @@
 import Reveal from "./Reveal";
-import { IconHeart, IconLock, IconCompass, IconMapPin } from "./icons";
+import { IconMediation, IconLockPremium, IconCompassPremium, IconMapPinPremium } from "./icons";
 
 const ITEMS = [
   {
-    icon: IconHeart,
+    icon: IconMediation,
     title: "Approche humaine",
     text: "Une écoute attentive de chaque situation, dans le respect des personnes concernées.",
   },
   {
-    icon: IconLock,
+    icon: IconLockPremium,
     title: "Confidentialité",
     text: "Un cadre discret et rigoureux pour la protection de vos renseignements.",
   },
   {
-    icon: IconCompass,
+    icon: IconCompassPremium,
     title: "Accompagnement personnalisé",
     text: "Des conseils adaptés à la réalité propre de chaque dossier.",
   },
   {
-    icon: IconMapPin,
+    icon: IconMapPinPremium,
     title: "Présence locale",
     text: "Un cabinet enraciné dans la communauté de Thetford Mines.",
   },

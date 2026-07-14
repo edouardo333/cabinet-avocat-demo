@@ -24,6 +24,7 @@ export default function ContactForm() {
 
   return (
     <form className="contact-form" onSubmit={handleSubmit} noValidate>
+      <p className="contact-form__notice">Formulaire de démonstration — non relié à une messagerie réelle.</p>
       <div className="contact-form__row">
         <label htmlFor="name">Nom</label>
         <input id="name" name="name" type="text" autoComplete="name" required />
@@ -45,9 +46,6 @@ export default function ContactForm() {
       <button type="submit" className="btn btn--primary">
         Envoyer le message
       </button>
-      <p className="contact-form__note">
-        Formulaire de démonstration à titre visuel seulement.
-      </p>
     </form>
   );
 }

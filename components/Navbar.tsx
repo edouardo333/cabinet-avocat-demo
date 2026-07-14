@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { IconClose, IconMenu, IconPhone } from "./icons";
 
@@ -38,12 +39,43 @@ export default function Navbar() {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
+  useEffect(() => {
+    function handleContactClick(e: MouseEvent) {
+      const link = (e.target as HTMLElement).closest('a[href="#contact"]');
+      if (!link) return;
+
+      const section = document.getElementById("contact");
+      if (!section) return;
+
+      e.preventDefault();
+
+      const heading = section.querySelector("h2") ?? section;
+      const navbarEl = document.querySelector<HTMLElement>(".navbar");
+      const navbarHeight = navbarEl ? navbarEl.getBoundingClientRect().height : 0;
+      const headingTop = heading.getBoundingClientRect().top + window.scrollY;
+      const comfortableGap = 24;
+      const scrollTarget = Math.max(headingTop - navbarHeight - comfortableGap, 0);
+
+      window.scrollTo({ top: scrollTarget, behavior: "smooth" });
+      history.pushState(null, "", "#contact");
+    }
+
+    document.addEventListener("click", handleContactClick);
+    return () => document.removeEventListener("click", handleContactClick);
+  }, []);
+
   return (
     <header className={`navbar ${scrolled ? "navbar--scrolled" : ""}`}>
       <div className="navbar__inner">
         <Link href="#accueil" className="navbar__logo" onClick={() => setMenuOpen(false)}>
-          <span className="navbar__logo-main">Côté Martineau</span>
-          <span className="navbar__logo-sub">Avocats</span>
+          <Image
+            src="/images/logo-cote-martineau.jpg"
+            alt="Côté Martineau, Avocats"
+            width={545}
+            height={203}
+            className="navbar__logo-image"
+            priority
+          />
         </Link>
 
         <nav className="navbar__nav" aria-label="Navigation principale">

@@ -6,15 +6,17 @@ export default function CabinetSection() {
     <section id="cabinet" className="cabinet">
       <div className="container cabinet__grid">
         <Reveal className="cabinet__media">
-          {/* Emplacement réservé — remplacer par une photographie du cabinet (public/images/cabinet-placeholder.svg) */}
           <div className="cabinet__frame">
             <Image
-              src="/images/cabinet-placeholder.svg"
-              alt="Emplacement réservé pour une photographie du cabinet Côté Martineau, avocats"
+              src="/images/porte-avocat.png"
+              alt="Porte d'entrée du cabinet Côté Martineau, avocats, à Thetford Mines"
               fill
               sizes="(max-width: 900px) 100vw, 45vw"
-              style={{ objectFit: "cover" }}
+              quality={100}
+              priority={false}
+              style={{ objectFit: "cover", objectPosition: "center top" }}
             />
+            <span className="cabinet__caption">Côté Martineau, avocats — Thetford Mines</span>
           </div>
         </Reveal>
 

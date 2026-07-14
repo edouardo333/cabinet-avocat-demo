@@ -27,7 +27,12 @@ export default function Hero() {
         </div>
       </div>
       <div className="hero__scroll-cue hero-anim hero-anim--5" aria-hidden="true">
-        <span />
+        <div className="hero__scroll-float">
+          <span className="hero__scroll-mouse">
+            <span className="hero__scroll-dot" />
+          </span>
+          <span className="hero__scroll-line" />
+        </div>
       </div>
     </section>
   );

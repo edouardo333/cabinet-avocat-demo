@@ -54,11 +54,12 @@ export default function Footer() {
       </div>
 
       <div className="container footer__bottom">
-        <p>
+        <p className="footer__legal">
           Le contenu présenté sur ce site est fourni à titre informatif seulement et ne constitue pas un avis
           juridique.
         </p>
-        <p>© {year} Côté Martineau, avocats. Tous droits réservés.</p>
+        <hr className="footer__divider" aria-hidden="true" />
+        <p className="footer__copyright">© {year} Côté Martineau, avocats. Tous droits réservés.</p>
         <p className="footer__disclaimer">Maquette de démonstration — Site non officiel.</p>
       </div>
     </footer>
